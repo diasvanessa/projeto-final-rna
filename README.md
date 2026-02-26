@@ -48,19 +48,60 @@ In the paper, we used individual investor transaction dataset obtained from *Nat
 
 ## How to Run
 
+
 The experiment was conducted on `Python 3.10.11` and packages listed in [requirements.txt](https://github.com/youngandbin/ICAIF2024/blob/main/requirements.txt).
+
+### Running the scripts
+
+To execute each model, use the following bash commands from the root of the project:
+
+```bash
+# DyRep
+bash run/run_dyrep.sh
+
+# Jodie
+bash run/run_jodie.sh
+
+# TGAT
+bash run/run_tgat.sh
+
+# PfoTGNRec (our method)
+bash run/run_ours.sh
+
+# PfoTGNRec with hyperparameter tuning
+bash run/run_ours_hyper.sh
+
+# Recommendation models
+bash baseline_rec/run_baseline_rec.sh
+bash baseline_rec/run_baseline_rec_evaluation.sh
+
+# Stock recommendation models
+bash baseline_stock_rec/run_baseline_stock_rec.sh
+bash baseline_stock_rec/run_baseline_stock_rec_evaluation.sh
+```
+
+These scripts offer a convenient way to execute the dynamic graph learning models and evaluate the output at once. 
 
 You can execute the following scripts:
 
 * **DyRep**: Utilize [run_dyrep.sh](https://github.com/youngandbin/ICAIF2024/blob/main/run/run_dyrep.sh) to run DyRep model.
 
+
+
 * **Jodie**: Utilize [run_jodie.sh](https://github.com/youngandbin/ICAIF2024/blob/main/run/run_jodie.sh) to run Jodie model.
+
+
 
 * **TGAT**: Utilize [run_tgat.sh](https://github.com/youngandbin/ICAIF2024/blob/main/run/run_tgat.sh) to run Jodie model.
 
+
+
 * **PfoTGNRec**: For our proposed method, PfoTGNRec, execute [run_ours.sh](https://github.com/youngandbin/ICAIF2024/blob/main/run/run_ours.sh)
 
+
 * **PfoTGNRec w. hyperparameters**: If you wish to run our model with hyperparameter tuning, use [run_ours_hyper.sh](https://github.com/youngandbin/ICAIF2024/blob/main/run/run_ours_hyper.sh)
+
+
 
 These scripts offer a convenient way to execute the dynamic graph learning models and evaluate the output at once. 
 
